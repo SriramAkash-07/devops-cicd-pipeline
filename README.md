@@ -6,6 +6,8 @@
 
 This project demonstrates an automated CI/CD pipeline for deploying a static website.
 
+!\[Website Screenshot](website.png)
+
 
 
 \## Technologies Used
@@ -40,9 +42,7 @@ This project demonstrates an automated CI/CD pipeline for deploying a static web
 
 \## Live Demo
 
-Add your live website URL here.
-
-
+https://sriramakash-07.github.io/devops-cicd-pipeline/
 
 \## Repository
 
