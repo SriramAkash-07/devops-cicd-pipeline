@@ -17,6 +17,14 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        - name: Validate HTML
+        run: |
+          if grep -qi "<html" index.html; then
+            echo "HTML validation passed!"
+          else
+            echo "HTML validation failed!"
+            exit 1
+          fi
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
