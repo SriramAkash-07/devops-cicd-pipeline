@@ -17,7 +17,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-        - name: Validate HTML
+
+      - name: Validate HTML
         run: |
           if grep -qi "<html" index.html; then
             echo "HTML validation passed!"
